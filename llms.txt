@@ -1,0 +1,23 @@
+# Structegra Digital Strategy e.U.
+
+> Unternehmensberatung einschließlich der Unternehmensorganisation sowie Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik, mit Schwerpunkt auf organisatorischer und technologischer Beratung, insbesondere in den Bereichen EnterpriseArchitektur, IT-Systemgestaltung, Prozessoptimierung und strategischer Technologieberatung, sowie begleitender Projektunterstützung und Coaching.
+
+
+## Kontakt
+- [Kontakt](https://structegra.eu/contact/form/)
+
+## Über mich
+- [Über mich](https://structegra.eu/about/bio/)
+- [Prinzipien und Arbeitsweise](https://structegra.eu/about/principles/): Klare, tragfähige Architektur statt Buzzwords: StructegrA steht für Orientierung, Verantwortung und Modelle, die Entscheidungen ermöglichen. Ein Ansatz, der Substanz über Inszenierung stellt und Unternehmen hilft, komplexe Systeme verständlich und handhabbar zu machen.
+- [Medien und Presse](https://structegra.eu/about/media/): Berichte über uns, unsere Experten und Projekte in Medien und Presse.
+
+## Leistungen
+- [IT-Beratung und Architektur](https://structegra.eu/offering/offer/): IT-Beratung aus Österreich: digitale Strategie, Enterprise-Architektur, Integration, Softwareauswahl, Governance, Trainings und Workshops. Vor Ort oder remote.
+- [Vorträge und Workshops](https://structegra.eu/offering/sessions/)
+
+## Rechtliches
+- [Datenschutz](https://structegra.eu/legal/privacy/)
+- [Impressum und Offenlegung](https://structegra.eu/legal/imprint/)
+
+## Projekte
+- [CoderDojo](https://structegra.eu/projects/coderdojo/): CoderDojo is a club for kids and teens who want to learn programming and have fun.
